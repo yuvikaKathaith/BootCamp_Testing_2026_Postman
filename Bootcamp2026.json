@@ -1,0 +1,22 @@
+{
+  {
+    "endpoint": "posts",
+	  "title": "ManualTesting",
+	  "body":"TestPlan"
+  },
+  {
+    "endpoint": "posts",
+	  "title": "AutomationTesting",
+	  "body":"SeleniumWebDriver"
+  },
+  {
+    "endpoint": "posts",
+	  "title": "ApiTesting",
+	  "body":"Postman"
+  },
+  {
+    "endpoint": "posts",
+	  "title": "MobileTesting",
+	  "body":"Appium"
+  }
+}
